@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+    <linearGradient id="wingGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f9a825"/>
+      <stop offset="100%" style="stop-color:#f57f17"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <circle cx="100" cy="100" r="95" fill="url(#bgGradient)" stroke="#f9a825" stroke-width="3"/>
+  
+  <!-- Eagle wings -->
+  <path d="M 30 100 Q 60 60 100 80 Q 140 60 170 100 Q 140 140 100 120 Q 60 140 30 100" 
+        fill="url(#wingGradient)" opacity="0.9"/>
+  
+  <!-- Body -->
+  <ellipse cx="100" cy="110" rx="25" ry="35" fill="#f9a825"/>
+  
+  <!-- Head -->
+  <circle cx="100" cy="70" r="22" fill="#f9a825"/>
+  
+  <!-- Beak -->
+  <path d="M 100 75 L 115 85 L 100 90 Z" fill="#ff6f00"/>
+  
+  <!-- Eye -->
+  <circle cx="105" cy="68" r="6" fill="#1a1a2e"/>
+  <circle cx="107" cy="66" r="2" fill="white"/>
+  
+  <!-- AI symbol (antenna) -->
+  <line x1="100" y1="48" x2="100" y2="35" stroke="#00e5ff" stroke-width="2"/>
+  <circle cx="100" cy="30" r="5" fill="#00e5ff"/>
+  
+  <!-- Text: P -->
+  <text x="100" y="155" font-family="Arial, sans-serif" font-size="24" 
+        font-weight="bold" fill="#f9a825" text-anchor="middle">PANDION</text>
+</svg>
